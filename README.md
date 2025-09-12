@@ -74,7 +74,7 @@ AuthMicroservice/
 
 1. **Clone the repository**
 ```bash
-   git clone https://github.com/davideshett/AuthMicroService.git
+   git clone https://github.com/davideshett/Authy.git
 ```
 
 2. **Restore dependencies**
