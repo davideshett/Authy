@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\Auth.Api.csproj": {}
+    "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\Auth.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\Auth.Api.csproj": {
+    "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\Auth.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\Auth.Api.csproj",
+        "projectUniqueName": "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\Auth.Api.csproj",
         "projectName": "Auth.Api",
-        "projectPath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\Auth.Api.csproj",
+        "projectPath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\Auth.Api.csproj",
         "packagesPath": "C:\\Users\\davideshett\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\obj\\",
+        "outputPath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

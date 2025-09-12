@@ -14,4 +14,10 @@
         <PackageReference Include="Aspire.Hosting.AppHost" Version="9.4.2"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\Auth.ApiGateway\Auth.ApiGateway.csproj" />
+      <ProjectReference Include="..\Auth.Api\Auth.Api.csproj" />
+      <ProjectReference Include="..\Auth.Notification\Auth.Notification.csproj" />
+    </ItemGroup>
+
 </Project>

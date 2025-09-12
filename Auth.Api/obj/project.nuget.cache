@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "UIH7//jeJsM=",
+  "dgSpecHash": "EK6Fo0ohgsc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\auth.api\\Auth.Api.csproj",
+  "projectFilePath": "C:\\Users\\davideshett\\RiderProjects\\Authy\\Auth.Api\\Auth.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\davideshett\\.nuget\\packages\\aspire.hosting\\9.4.2\\aspire.hosting.9.4.2.nupkg.sha512",
     "C:\\Users\\davideshett\\.nuget\\packages\\aspire.hosting.rabbitmq\\9.4.2\\aspire.hosting.rabbitmq.9.4.2.nupkg.sha512",

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Auth.Notification")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b28c4827039b7e25ab20393f86d106f30baa8ac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4fc04c4337eceec6dd4bb7bc97f39ebcdfc30b95")]
 [assembly: System.Reflection.AssemblyProductAttribute("Auth.Notification")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Auth.Notification")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
